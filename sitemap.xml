@@ -41,6 +41,16 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://redevotionapp.com/copyright.html</loc>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://redevotionapp.com/resources.html</loc>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://redevotionapp.com/guides/mcheyne-bible-reading-plan</loc>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
