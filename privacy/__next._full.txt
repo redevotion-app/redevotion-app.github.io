@@ -28,20 +28,20 @@ b:[["children",{"s":"privacy","h":512,"d":{"r":"$Lc","p":false,"v":"$d"},"c":"$Q
 9:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/457aoxz8up3ii.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 a:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3xs4q1ics6l0q.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 c:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
-15:T435f,<h1>Privacy Policy</h1>
-<p class="meta">Redevotion for iPhone · Effective date: November 20, 2026</p>
+15:T434e,<h1>Privacy Policy</h1>
+<p class="meta">Redevotion for iPhone · Effective date: December 22, 2026</p>
 <p class="jump"><a href="#today">Current iPhone test version</a> · <a href="#family-sync">Family Sync (coming soon)</a> · <a href="#website">This website and contacting us</a></p>
 
 <div class="note"><strong>At a glance</strong>
 <ul>
 <li>This policy describes Redevotion for iPhone. Redevotion for Android is in development; before it is released, this policy will be updated to describe it.</li>
 <li class="now"><strong>Today:</strong> Redevotion keeps your devotional life on your iPhone. It has no accounts and no server, and it makes no network connections of its own.</li>
-<li class="planned"><strong>Coming soon:</strong> Family Sync, an optional feature that would let the members of a household share certain family records through an online service. It is <strong>not part of the current private iPhone test version</strong>. This policy explains how it is planned to work so you know before it arrives.</li>
+<li class="planned"><strong>Coming soon:</strong> Family Sync, an optional feature that would let the members of a household share certain family records through an online service. It is <strong>not part of the current version of Redevotion</strong>. This policy explains how it is planned to work so you know before it arrives.</li>
 <li>We do not add advertising, tracking or analytics to Redevotion.</li>
 </ul></div>
 
 <h2 id="today">1. Redevotion today (the current version)</h2>
-<p>Redevotion is a private Bible reading and prayer app. It keeps your devotional life on your iPhone and does not send it anywhere. Everything in this section describes the current iPhone version being tested privately, which does not include Family Sync.</p>
+<p>Redevotion is a private Bible reading and prayer app. It keeps your devotional life on your iPhone and does not send it anywhere. Everything in this section describes the current version of Redevotion for iPhone, which does not include Family Sync.</p>
 
 <div class="subhead"><h3 id="what-stays-on-your-device">What stays on your device</h3><a class="subhead-link" href="#what-stays-on-your-device" aria-label="Link to this part: What stays on your device"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8.5 11.5a3.2 3.2 0 0 0 4.6 0l3-3a3.2 3.2 0 0 0-4.6-4.6l-1 1M11.5 8.5a3.2 3.2 0 0 0-4.6 0l-3 3a3.2 3.2 0 0 0 4.6 4.6l1-1" /></svg></a></div>
 <p>Everything you enter or record in Redevotion is stored only on your iPhone: your Bible reading plan and progress, prayer lists and requests, catechism and Memory progress, Personal Devotion and Family Worship records, notes, and your settings. Redevotion has no accounts and no server, and it does not upload this information.</p>
@@ -67,7 +67,7 @@ c:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children
 <p>Deleting Redevotion from your iPhone removes its data from the device. Backup files you exported are separate and stay where you saved them until you delete them.</p>
 
 <div class="planned-section"><h2 id="family-sync">2. Optional Family Sync (coming soon)</h2>
-<div class="note"><p><strong>Status: coming soon, not yet available.</strong> Family Sync is not part of the current private iPhone test version, and nothing in this section applies to you unless you install a future version that includes it and choose to turn it on. This section describes the <strong>planned design</strong>. Some details are still being finalized and tested and may change. We expect to try Family Sync first with a small group of invited testers. The exact deletion and retention procedures have not been finalized or verified yet; we will confirm them and describe them here before any version that includes Family Sync is distributed, including to outside testers. We will update this policy before any version that includes Family Sync is released to the public.</p></div>
+<div class="note"><p><strong>Status: coming soon, not yet available.</strong> Family Sync is not part of the current version of Redevotion, and nothing in this section applies to you unless you install a future version that includes it and choose to turn it on. This section describes the <strong>planned design</strong>. Some details are still being finalized and tested and may change. We expect to try Family Sync first with a small group of invited testers. The exact deletion and retention procedures have not been finalized or verified yet; we will confirm them and describe them here before any version that includes Family Sync is distributed, including to outside testers. We will update this policy before any version that includes Family Sync is released to the public.</p></div>
 
 <div class="subhead"><h3 id="how-it-is-planned-to-work">How it is planned to work</h3><a class="subhead-link" href="#how-it-is-planned-to-work" aria-label="Link to this part: How it is planned to work"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M8.5 11.5a3.2 3.2 0 0 0 4.6 0l3-3a3.2 3.2 0 0 0-4.6-4.6l-1 1M11.5 8.5a3.2 3.2 0 0 0-4.6 0l-3 3a3.2 3.2 0 0 0 4.6 4.6l1-1" /></svg></a></div>
 <ul>
